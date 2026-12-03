@@ -7,18 +7,18 @@ class Srz < Formula
   on_macos do
     on_arm do
       url "https://github.com/NewGuy012/srz/releases/download/v#{version}/srz-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "ea507a6412629b08f494e08d52341b72c75e9e7599ad799d903adac57f45a0d7"
+      sha256 "d0f0d04241dd4b04a1a8e82a8512f6e49b3a50064e4c0a609a36c41e12ffadf5"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/NewGuy012/srz/releases/download/v#{version}/srz-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "30a92c8846f50e905e3be34fd32148db5e3ecf5824ab9a7a650b6169c235ec82"
+      sha256 "783fcf0077a49ace174127f1c4bc028d85f7e618a7bc37ad3d636b7dd2d4fab0"
     end
     on_arm do
       url "https://github.com/NewGuy012/srz/releases/download/v#{version}/srz-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e043aadd9d1f7d9c92afaf179c1ae031b5d4fe7d3648f7bc33ccd8bda5dcc6de"
+      sha256 "75a4097a38014539d5fee16873534707b1da7094f1e96e0158a56b89cb35fb43"
     end
   end
 
