@@ -1,24 +1,24 @@
 class Srz < Formula
   desc "Fast, modular CLI to summarize webpages, documents, books, and live news using local LLMs"
   homepage "https://github.com/NewGuy012/srz"
-  version "0.8.0"
+  version "0.8.1"
   license "BSD-3-Clause"
 
   on_macos do
     on_arm do
       url "https://github.com/NewGuy012/srz/releases/download/v#{version}/srz-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "2fcd2be5d4c24043f161fd38f6d33c87f8cdd9fbb645428a6ad9b8e6dff2dd65"
+      sha256 "927b0bd5baf6d4b36c15f0c8533cf8d53e86df6232f90549a13fcaf946d70c5a"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/NewGuy012/srz/releases/download/v#{version}/srz-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d9870915d72573f4e4c3d5834bb2dc15f4b47e0c04c6db53329a9775d0e63b95"
+      sha256 "b51d6a9a4bf59736250eaf68b7058176767bd79dfa22463609aa4d0128cd80b2"
     end
     on_arm do
       url "https://github.com/NewGuy012/srz/releases/download/v#{version}/srz-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c8b588d0d4e742f53ab0fd9bc7ee0f4668386c7b4b9817408dcb714d18784704"
+      sha256 "9691b644e28760adedf640eae919f97b43ef4ecd87d611e308a58a706b2f6731"
     end
   end
 
